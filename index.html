@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> 2026 Calendar </title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.row {
+    margin: 0 -8px;
+}
+
+.row > div {
+    padding: 0 8px;
+}
+
+.month {
+    background: linear-gradient(135deg, #d1b0b0 0%, #e0d0c2 100%);
+    border: 2px solid #D2B7A6;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(210, 183, 166, 0.3);
+    overflow: hidden;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.month h5 {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    margin: 0;
+    background: rgba(255,255,255,0.9);
+    font-weight: 600;
+    color: #495057;
+    flex-shrink: 0;
+    backdrop-filter: blur(10px);
+}
+
+.days, .dates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.days {
+    background: rgba(255,255,255,0.95);
+    flex-shrink: 0;
+}
+
+.days div {
+    font-weight: 600;
+    padding: 12px 8px;
+    font-size: 12px;
+    color: #555;
+    border-right: 1px solid #eee;
+}
+
+.days div:last-child {
+    border-right: none;
+}
+
+.dates {
+    flex-grow: 1;
+    min-height: 0;
+}
+
+.dates div {
+    padding: 12px 4px;
+    border-right: 1px solid rgba(255,255,255,0.3);
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 500;
+    position: relative;
+    transition: all 0.2s;
+    background: rgba(255,255,255,0.95);
+    color: #333;
+    backdrop-filter: blur(5px);
+}
+
+.dates div:last-child {
+    border-right: none;
+}
+
+.dates div:hover {
+    background: rgba(255,255,255,1);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.dates div:empty {
+    background: rgba(255,255,255,0.7);
+}
+
+
+.dates div:nth-child(7n+1) {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.dates div:nth-child(7n) { 
+    color: #007bff;
+    font-weight: 600;
+}
+
+
+@media (max-width: 1200px) {
+    .month {
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .month {
+        margin-bottom: 15px;
+        height: 280px;
+    }
+    
+    .dates div {
+        padding: 8px 2px;
+        font-size: 12px;
+        min-height: 32px;
+    }
+    
+    .days div {
+        padding: 8px 4px;
+        font-size: 11px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container my-4">
+<h2> Calendar 2026 by Jhenmer Evangelista</h2>
+
+<div class="row">
+
+<div class="col-md-3"><div class="month"><h5>January</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div></div><div></div><div>1</div><div>2</div><div>3</div>
+<div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div>
+<div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div>
+<div>18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div>
+<div>25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>February</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div>
+<div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+<div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div>
+<div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>March</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div>
+<div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+<div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div>
+<div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div>
+<div>29</div><div>30</div><div>31</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div><div></div><div></div><div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>April</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div>
+<div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div>
+<div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div>
+<div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+<div>26</div><div>27</div><div>28</div><div>29</div><div>30</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div><div></div><div></div><div></div>
+</div></div></div>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-3"><div class="month"><h5>May</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div></div><div></div><div></div><div>1</div><div>2</div>
+<div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div>
+<div>10</div><div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div>
+<div>17</div><div>18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div>
+<div>24</div><div>25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div>
+<div>31</div>
+<div></div><div></div><div></div><div></div><div></div><div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>June</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div>
+<div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div>
+<div>14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div>
+<div>21</div><div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div>
+<div>28</div><div>29</div><div>30</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div><div></div><div></div><div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>July</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div>
+<div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div>
+<div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div>
+<div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+<div>26</div><div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>August</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div></div><div></div><div></div><div>1</div><div>2</div>
+<div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div>
+<div>10</div><div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div>
+<div>17</div><div>18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div>
+<div>24</div><div>25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div>
+<div>31</div>
+<div></div><div></div><div></div><div></div><div></div><div></div>
+</div></div></div>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-3"><div class="month"><h5>September</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div>
+<div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div>
+<div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div>
+<div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div><div>26</div>
+<div>27</div><div>28</div><div>29</div><div>30</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div><div></div><div></div><div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>October</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div></div><div></div><div>1</div><div>2</div><div>3</div>
+<div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div>
+<div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div>
+<div>18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div>
+<div>25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>November</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div>
+<div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+<div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div>
+<div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div>
+<div>29</div><div>30</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div><div></div><div></div><div></div>
+</div></div></div>
+
+<div class="col-md-3"><div class="month"><h5>December</h5>
+<div class="days"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+<div class="dates">
+<div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div>
+<div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div>
+<div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div>
+<div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div><div>26</div>
+<div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+<div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+<div></div><div></div><div></div><div></div>
+</div></div></div>
+
+</div>
+</div>
+
+</body>
+</html>
